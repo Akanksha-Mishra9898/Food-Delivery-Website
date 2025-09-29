@@ -1,0 +1,132 @@
+
+.main{
+    height: 100%;
+    width: 100%;
+
+}
+.pizza{
+    height: 370px;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+     
+}
+.main h2{
+font-size: 50px;
+text-align: center;
+}
+ 
+.pizza1{
+    height: 360px;
+    width: 220px;
+    border-radius: 5px;
+    
+}
+.pizza1 img{
+    height: 280px;
+    width: 220px;
+     border-radius: 5px;
+}
+.pizza2{
+     height: 360px;
+    width: 220px;
+     border-radius: 5px;
+}
+.pizza2 img{
+    height: 280px;
+    width: 220px;
+     border-radius: 5px;
+}
+.pizza3{
+     height: 360px;
+    width: 220px;
+     border-radius: 5px;
+}
+.pizza3 img{
+    height: 280px;
+    width: 220px;
+     border-radius: 5px;
+}
+.pizza4{
+     height: 360px;
+    width: 220px;
+     border-radius: 5px;
+}
+.pizza4 img{
+    height: 280px;
+    width: 220px;
+     border-radius: 5px;
+}
+h1{
+    font-size: 20px;
+    text-align: center;
+}
+.burger{
+ height: 370px;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+}
+.burger1{
+   height: 280px;
+    width: 220px;
+     border-radius: 5px; 
+}
+.burger img{
+    height: 280px;
+    width: 220px;
+     border-radius: 5px;
+}
+.burger2{
+   height: 280px;
+    width: 220px;
+     border-radius: 5px; 
+}
+.burger3{
+   height: 280px;
+    width: 220px;
+     border-radius: 5px; 
+}
+.burger4{
+   height: 280px;
+    width: 220px;
+     border-radius: 5px; 
+}
+.burger4 img{
+    height: 280px;
+    width: 220px;
+     border-radius: 5px;
+}
+.sandwich{
+   height: 370px;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+   
+}
+.sandwich img{
+    height: 280px;
+    width: 220px;
+     border-radius: 5px;
+}
+.sand1{
+    height: 280px;
+    width: 220px;
+     border-radius: 5px; 
+}
+.italian{
+    height: 370px;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+}
+.italian img{
+    height: 280px;
+    width: 220px;
+     border-radius: 5px;
+}
+.italian1{
+    height: 280px;
+    width: 220px;
+     border-radius: 5px; 
+}
